@@ -1,6 +1,6 @@
 // FormSubmit inbox. Not shown on the site.
 // After the inbox exists, submit the form once and click the FormSubmit activation email.
-const FORM_EMAIL = "jake@summitproviderstaffing.com";
+const FORM_EMAIL = "gideon@summitproviderstaffing.com";
 
 const site = JSON.parse(document.getElementById("site-config")?.textContent || "{}");
 
